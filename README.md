@@ -1,3 +1,3 @@
 # Git Learning Log
 
-Status: draft
+Status: published
