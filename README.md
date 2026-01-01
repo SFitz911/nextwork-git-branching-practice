@@ -1,3 +1,3 @@
 # Git Learning Log
 
-Status: published
+Status: published (reviewed)
